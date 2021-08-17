@@ -5,29 +5,29 @@ Welcome to the TeleBotCSharp wiki!
 ### Template
 
 Importing necessary 
-```
+```c#
 using TeleBotCSharp;
 ```
 
 Creating bot object in head of class
-```
+```c#
 public static TeleBotCs bot;
 ```
 
 Initializing bot object
-```
+```c#
 string token = "YOUR TOKEN HERE";
 bot = new TeleBotCs(token);
 ```
 
 For handling messages adding this
-```
+```c#
 var botService = new TeleBotService(bot);
 botService.StartBotAsync();
 ```
 
 Adding handler for /start
-```
+```c#
 [CommandHandler("start")]
 public async void Start(Result result)
 {
@@ -37,7 +37,7 @@ public async void Start(Result result)
 
 ### Summary
 
-```
+```c#
 namespace TelegramTestBot
 {
     class Program
@@ -66,7 +66,7 @@ namespace TelegramTestBot
 # Avalible handlers
 
 * MessageHandler
-    ```
+    ```c#
     [MessageHandler]
         public async void MessageHandler(Result result)
         {
@@ -76,7 +76,7 @@ namespace TelegramTestBot
     ```
 
 * PhotoHandler
-    ```
+    ```c#
     [PhotoHandler]
     public async void PhotoHandler(Result result)
     {
@@ -86,7 +86,7 @@ namespace TelegramTestBot
     ```
 
 * CommandHandler **(Should use with parameter)**
-    ```
+    ```c#
         [CommandHandler("start")]
         public async void Start(Result result)
         {
@@ -95,7 +95,7 @@ namespace TelegramTestBot
     ```
 
 * CallbackDataHandler
-    ```
+    ```c#
         [CallbackDataHandler]
         public async void Callback(Result result)
         {
@@ -104,7 +104,7 @@ namespace TelegramTestBot
     ```
 
 * ContactHandler
-    ```
+    ```c#
         [ContactHandler]
         public async void Contact(Result result)
         {
