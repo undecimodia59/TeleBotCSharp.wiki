@@ -1,5 +1,3 @@
-# Avalible handlers
-
 * MessageHandler
     ```c#
     [MessageHandler]
