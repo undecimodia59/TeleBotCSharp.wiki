@@ -7,7 +7,6 @@ Welcome to the TeleBotCSharp wiki!
 Importing necessary 
 ```c#
 using TeleBotCSharp;
-using CsTeleBot;
 ```
 
 Creating bot object in head of class
